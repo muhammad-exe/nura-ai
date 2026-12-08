@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.BeMyEyes" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/primary_blue</item>
+        <item name="colorPrimaryVariant">@color/primary_dark_blue</item>
+        <item name="colorSecondary">@color/accent_cyan</item>
+        <item name="android:statusBarColor">@color/primary_dark_blue</item>
+        <item name="android:navigationBarColor">@color/primary_gradient_end</item>
+        <item name="android:windowBackground">@color/background_light</item>
+    </style>
+</resources>

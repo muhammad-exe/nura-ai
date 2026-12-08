@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand Primary Colors (Nura Dark Green & Light Green Theme) -->
+    <color name="primary_blue">#1B7A43</color>
+    <color name="primary_dark_blue">#0B3D2E</color>
+    <color name="primary_gradient_end">#2E9E5B</color>
+    <color name="accent_cyan">#81E6A5</color>
+    <color name="accent_glow">#4DFFFFFF</color>
+    <color name="accent_yellow">#FFD54F</color>
+    <color name="accent_green">#4CAF50</color>
+    <color name="accent_purple">#2E7D32</color>
+
+    <!-- State & Feedback Colors -->
+    <color name="state_idle">#FFFFFF</color>
+    <color name="state_listening">#81E6A5</color>
+    <color name="state_processing">#FFD54F</color>
+    <color name="state_speaking">#A5D6A7</color>
+    <color name="state_error">#FF6E6E</color>
+    <color name="primary_red">#D32F2F</color>
+
+    <!-- Neutral & High Contrast -->
+    <color name="white">#FFFFFFFF</color>
+    <color name="white_80">#CCFFFFFF</color>
+    <color name="white_60">#99FFFFFF</color>
+    <color name="text_primary">#112218</color>
+    <color name="text_secondary">#4A6354</color>
+    <color name="background_light">#F1F8F4</color>
+    <color name="card_background">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+    <color name="border_color">#260B3D2E</color>
+
+    <!-- Module Card Colors (Dark Green & Light Green Palette) -->
+    <color name="card_voice">#1B7A43</color>
+    <color name="card_reader">#145A32</color>
+    <color name="card_detection">#2E9E5B</color>
+    <color name="card_emergency">#D32F2F</color>
+    <color name="card_reminders">#388E3C</color>
+    <color name="card_settings">#43A047</color>
+</resources>

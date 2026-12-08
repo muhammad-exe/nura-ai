@@ -1,0 +1,48 @@
+<resources>
+    <string name="app_name">Nura</string>
+    <string name="app_tagline">See More. Understand More. Live More Independently.</string>
+
+    <!-- Voice Assistant Strings -->
+    <string name="title_voice_assistant">Voice Assistant</string>
+    <string name="status_tap_to_speak">Tap to Speak</string>
+    <string name="subtitle_voice_assistant">Ask anything… I\'m here to help!</string>
+    <string name="status_listening">Listening…</string>
+    <string name="subtitle_listening">Say a command, e.g. \"Open reader\" or \"Help\"</string>
+    <string name="status_processing">Processing…</string>
+    <string name="subtitle_processing">Transcribing…</string>
+    <string name="status_thinking">Thinking…</string>
+    <string name="subtitle_thinking">AI is thinking…</string>
+    <string name="status_speaking">Speaking…</string>
+    <string name="status_error">Error</string>
+
+    <!-- Accessibility Descriptions -->
+    <string name="desc_btn_back">Navigate back to previous screen</string>
+    <string name="desc_btn_settings">Open application settings</string>
+    <string name="desc_btn_mic_idle">Microphone button. Currently idle. Double tap to start speaking.</string>
+    <string name="desc_btn_mic_listening">Microphone button. Currently listening. Double tap to stop listening.</string>
+    <string name="desc_btn_mic_thinking">Assistant is thinking. Double tap to cancel.</string>
+    <string name="desc_btn_mic_speaking">Assistant is speaking. Double tap to interrupt.</string>
+    <string name="desc_waveform">Audio waveform display</string>
+    <string name="desc_transcript_label">Recognized speech transcript</string>
+
+    <!-- Navigation & Titles -->
+    <string name="nav_home">Home</string>
+    <string name="nav_reader">Smart Reader</string>
+    <string name="nav_object_detection">Object Detection</string>
+    <string name="nav_reminders">Voice Reminders</string>
+    <string name="nav_emergency">Emergency SOS</string>
+    <string name="nav_settings">Settings</string>
+    <string name="nav_history">History</string>
+
+    <!-- Permission Strings -->
+    <string name="permission_mic_rationale">Nura requires microphone access to listen to your voice commands. Please grant audio permission.</string>
+    <string name="permission_grant">Grant Permission</string>
+    <string name="permission_cancel">Cancel</string>
+    <string name="permission_denied_tts">Microphone permission was denied. Please grant microphone access in device settings to use voice commands.</string>
+    <!-- Accessibility Service & WhatsApp Strings -->
+    <string name="accessibility_service_desc">Provides accessible navigation, WhatsApp voice and touch control, and UI announcements for blind and visually impaired users.</string>
+    <string name="status_waiting_selection">Waiting for selection…</string>
+    <string name="status_waiting_confirmation">Waiting for confirmation…</string>
+    <string name="status_executing">Executing…</string>
+    <string name="status_cancelled">Cancelled</string>
+</resources>

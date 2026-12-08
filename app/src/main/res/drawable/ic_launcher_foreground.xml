@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Soft drop shadow under the eye -->
+    <path
+        android:fillColor="#26000000"
+        android:pathData="M54,39.5C39.2,39.5 27.6,49.4 24.5,55.5C27.6,61.6 39.2,71.5 54,71.5C68.8,71.5 80.4,61.6 83.5,55.5C80.4,49.4 68.8,39.5 54,39.5Z" />
+
+    <!-- Outer white eye sclera -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,37.5C39.2,37.5 27.6,47.4 24.5,53.5C27.6,59.6 39.2,69.5 54,69.5C68.8,69.5 80.4,59.6 83.5,53.5C80.4,47.4 68.8,37.5 54,37.5Z" />
+
+    <!-- Light green accent arcs symbolizing Nura AI vision & audio guidance -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M34,34.5C39.8,30.3 46.6,28 54,28C61.4,28 68.2,30.3 74,34.5"
+        android:strokeColor="#81E6A5"
+        android:strokeLineCap="round"
+        android:strokeWidth="2.6" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M40.5,27.5C44.6,25.2 49.2,24 54,24C58.8,24 63.4,25.2 67.5,27.5"
+        android:strokeColor="#A5D6A7"
+        android:strokeLineCap="round"
+        android:strokeWidth="2.2" />
+
+    <!-- Outer iris ring (Light Green to Dark Green) -->
+    <path android:pathData="M54,41a12.5,12.5 0 1,0 0,25a12.5,12.5 0 1,0 0,-25z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="63"
+                android:endY="63"
+                android:startX="45"
+                android:startY="44"
+                android:type="linear">
+                <item
+                    android:color="#66BB6A"
+                    android:offset="0.0" />
+                <item
+                    android:color="#145A32"
+                    android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Inner pupil -->
+    <path
+        android:fillColor="#07291E"
+        android:pathData="M54,47.5a6,6 0 1,0 0,12a6,6 0 1,0 0,-12z" />
+
+    <!-- Specular catchlights -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M50.8,48.5a2.4,2.4 0 1,0 0,4.8a2.4,2.4 0 1,0 0,-4.8z" />
+    <path
+        android:fillColor="#B3FFFFFF"
+        android:pathData="M57.2,55.2a1.2,1.2 0 1,0 0,2.4a1.2,1.2 0 1,0 0,-2.4z" />
+</vector>

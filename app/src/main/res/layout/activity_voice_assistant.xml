@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/rootVoiceLayout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_voice_gradient"
+    android:fitsSystemWindows="true">
+
+    <!-- Top Navigation Bar -->
+    <ImageButton
+        android:id="@+id/btnBack"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="16dp"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:contentDescription="@string/desc_btn_back"
+        android:padding="12dp"
+        android:src="@drawable/ic_arrow_back"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/tvHeaderTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/title_voice_assistant"
+        android:textColor="@color/white"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="@id/btnBack"
+        app:layout_constraintEnd_toStartOf="@id/btnSettings"
+        app:layout_constraintStart_toEndOf="@id/btnBack"
+        app:layout_constraintTop_toTopOf="@id/btnBack" />
+
+    <ImageButton
+        android:id="@+id/btnSettings"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:layout_marginTop="16dp"
+        android:layout_marginEnd="16dp"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:contentDescription="@string/desc_btn_settings"
+        android:padding="12dp"
+        android:src="@drawable/ic_settings"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!-- Center Concentric Microphone Group -->
+    <View
+        android:id="@+id/viewMicOuterGlow"
+        android:layout_width="230dp"
+        android:layout_height="230dp"
+        android:background="@drawable/bg_mic_outer_glow"
+        android:importantForAccessibility="no"
+        app:layout_constraintBottom_toTopOf="@id/waveformView"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvHeaderTitle"
+        app:layout_constraintVertical_bias="0.45" />
+
+    <View
+        android:id="@+id/viewMicMiddleRing"
+        android:layout_width="165dp"
+        android:layout_height="165dp"
+        android:background="@drawable/bg_mic_middle_ring"
+        android:importantForAccessibility="no"
+        app:layout_constraintBottom_toBottomOf="@id/viewMicOuterGlow"
+        app:layout_constraintEnd_toEndOf="@id/viewMicOuterGlow"
+        app:layout_constraintStart_toStartOf="@id/viewMicOuterGlow"
+        app:layout_constraintTop_toTopOf="@id/viewMicOuterGlow" />
+
+    <ImageButton
+        android:id="@+id/btnMic"
+        android:layout_width="110dp"
+        android:layout_height="110dp"
+        android:background="@drawable/bg_mic_button"
+        android:contentDescription="@string/desc_btn_mic_idle"
+        android:elevation="6dp"
+        android:padding="28dp"
+        android:scaleType="fitCenter"
+        android:src="@drawable/ic_mic"
+        app:layout_constraintBottom_toBottomOf="@id/viewMicOuterGlow"
+        app:layout_constraintEnd_toEndOf="@id/viewMicOuterGlow"
+        app:layout_constraintStart_toStartOf="@id/viewMicOuterGlow"
+        app:layout_constraintTop_toTopOf="@id/viewMicOuterGlow" />
+
+    <!-- Animated Waveform View -->
+    <com.bemyeyes.app.ui.WaveformView
+        android:id="@+id/waveformView"
+        android:layout_width="match_parent"
+        android:layout_height="70dp"
+        android:layout_marginStart="32dp"
+        android:layout_marginEnd="32dp"
+        android:layout_marginBottom="24dp"
+        android:importantForAccessibility="no"
+        app:layout_constraintBottom_toTopOf="@id/tvStatusTitle"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <!-- Status Title ("Tap to Speak") -->
+    <TextView
+        android:id="@+id/tvStatusTitle"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="24dp"
+        android:layout_marginEnd="24dp"
+        android:layout_marginBottom="8dp"
+        android:gravity="center"
+        android:text="@string/status_tap_to_speak"
+        android:textColor="@color/white"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toTopOf="@id/tvStatusSubtitle"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <!-- Subtitle ("Ask anything... I'm here to help!") -->
+    <TextView
+        android:id="@+id/tvStatusSubtitle"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="32dp"
+        android:layout_marginEnd="32dp"
+        android:layout_marginBottom="20dp"
+        android:gravity="center"
+        android:text="@string/subtitle_voice_assistant"
+        android:textColor="@color/white_80"
+        android:textSize="16sp"
+        app:layout_constraintBottom_toTopOf="@id/cardTranscript"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <!-- Speech Transcript & Feedback Card -->
+    <com.google.android.material.card.MaterialCardView
+        android:id="@+id/cardTranscript"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="24dp"
+        android:layout_marginEnd="24dp"
+        android:layout_marginBottom="28dp"
+        android:visibility="invisible"
+        app:cardBackgroundColor="#2EFFFFFF"
+        app:cardCornerRadius="14dp"
+        app:cardElevation="0dp"
+        app:contentPadding="14dp"
+        app:strokeColor="#4DFFFFFF"
+        app:strokeWidth="1dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        tools:visibility="visible">
+
+        <TextView
+            android:id="@+id/tvTranscript"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:textColor="@color/white"
+            android:textSize="15sp"
+            android:textStyle="normal"
+            tools:text="You said: &quot;Open reader&quot;" />
+    </com.google.android.material.card.MaterialCardView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
