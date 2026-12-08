@@ -18,7 +18,7 @@ public class WakeWordDetector {
     // Regex pattern matching exact English wake phrase variations with word boundaries,
     // or Urdu script phonetic representations with whitespace/boundary flexibility.
     private static final Pattern WAKE_PHRASE_PATTERN = Pattern.compile(
-            "(?i)(?:\\b(?:nura|nuraa|noora|nora|neura|noura|noor)\\b|(?:نورا|نورہ|نور))"
+            "(?i)(?:\\b(?:nura|nuraa|noora|nora|neura|noura|noor|nu\\s+ra|noo\\s+ra|new\\s+ra)\\b|(?:نورا|نورہ|نور))"
     );
 
     /**
